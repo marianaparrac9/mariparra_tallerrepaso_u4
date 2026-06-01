@@ -1,0 +1,1 @@
+{"root":["./src/main.tsx","./src/vite-env.d.ts","./src/components/depform.tsx","./src/components/deplist.tsx","./src/components/empform.tsx","./src/components/emplist.tsx","./src/pages/tallermari.tsx","./src/services/supabase.ts","./src/types/departamento.ts","./src/types/empleado.ts"],"errors":true,"version":"6.0.3"}
